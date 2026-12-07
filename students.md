@@ -23,13 +23,6 @@ title: Students
 - Madelyn Zhang: acute lower respiratory infections associated with air pollution exposure in rural Bangladesh
 - Kensley Zhou: multi-frequency noise sources in the Permian Basin
 
-### Former Postdoctoral Fellows
-
-- Xiaozhe Yin (2023–2025)
-- Charlie Zhong (2020–2023)
-- Masoud Fallah-Shorshani (2019–2023)
-- Catherine Tuglus (2011–2012)
-
 ### Former PhD Students
 
 - Lei Sun (PhD Statistical Sciences, 2024)
@@ -42,3 +35,10 @@ title: Students
 - Charlie Zhong (PhD Epidemiology, USC, 2020)
 - Temuulen Enebish (PhD Epidemiology, USC, 2020)
 - Wansu Chen (PhD Biostatistics, USC, 2018)
+
+### Former Postdoctoral Fellows
+
+- Xiaozhe Yin (2023–2025)
+- Charlie Zhong (2020–2023)
+- Masoud Fallah-Shorshani (2019–2023)
+- Catherine Tuglus (2011–2012)
