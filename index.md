@@ -1,27 +1,7 @@
 ---
 layout: default
 title: Meredith Franklin
-photo: IMG_4450.jpg
-
-# The lines under your photo, in order.
-address:
-  - Professor
-  - University of Toronto
-  - Department of Statistical Sciences
-  - School of the Environment
-  - 700 University Ave
-  - Toronto, Ontario, Canada
-
-# The links under your address, in order.
-links:
-  - name: UToronto Faculty Website
-    url: https://www.statistics.utoronto.ca/people/directories/all-faculty/meredith-franklin
-  - name: GitHub Profile
-    url: https://github.com/meredithfranklin
-  - name: Google Scholar
-    url: https://scholar.google.com/citations?user=kIHe4WAAAAAJ&hl=en
-  - name: LinkedIn
-    url: https://www.linkedin.com/in/meredithfranklin
+# The photo, address and links on the left are in _data/sidebar.yml.
 ---
 
 I am a Professor in the Department of Statistical Sciences and the School of the Environment at the University of Toronto. Previously I was a faculty member in the Biostatistics Division at the University of Southern California in Los Angeles (2010-2021).
@@ -64,27 +44,22 @@ My research focuses on the development of spatiotemporal methods in statistics a
 
   *Selected papers:* [Franklin et al. 2026](https://doi.org/10.1016/j.envpol.2026.127916)
 
-### Students
+### Current Students
 
 **PhD students**
 
-- Yovna Junglee (Statistical Sciences, co-supervised): space-time covariance models for spatially misaligned data
-- Mandy Yao (Statistical Sciences): environmental mixture modeling
+- Yovna Junglee (Statistical Sciences): space-time covariance models for spatially misaligned data
+- Mandy Yao (Statistical Sciences): convolutional smooth quantile machine learning and uncertainty quantification
 - Jerry Wu (Statistical Sciences): advances in non-negative matrix factorization
-- Fred Song (Statistical Sciences, co-supervised): adaptive experiments in high-dimensional settings
-- Bernard Miskic (Statistical Sciences, co-supervised)
-- Timoteo Frelau (Civil & Mineral Engineering, co-supervised): noise extremes in freight transportation
+- Fred Song (Statistical Sciences): adaptive experiments in high-dimensional settings
+- Bernard Miskic (Statistical Sciences): multipollutant models with extreme values
+- Timoteo Frelau (Civil & Mineral Engineering): noise in freight transportation
 - Joey Hotz (Statistical Sciences)
-- Vinky Zhang (Statistical Sciences, co-supervised)
+- Vinky Zhang (Statistical Sciences)
 
-**Undergraduate researchers (summer 2026)**
+**Undergraduate student researchers**
 
-- Quinn Reynolds: quantifying environmental action in faith communities
 - Alice Lu: satellite model transferability
-- Kensley Zhou and Madelyn Zhang: assessing methane emissions from satellites
-
-### Teaching
-
-**UToronto Courses**: Spatial Data Analysis [(STA465/STA2016/ENV1112)](https://github.com/meredithfranklin/courses/tree/master/Spatial), Data Science II [(JSC370)](https://github.com/JSC370/jsc370-2023/), Statistical Models in Data Science [(STA272)](https://sta272.github.io/sta272-20261/), Statistical Theory (STA255), Research in Environment and Sustainability (ENV1197)
-
-**USC Courses**: Health Data Science (PM566), Mathematical Statistics [(PM 522b)](https://github.com/meredithfranklin/courses/tree/master/Inference), and Spatial Statistics (PM 569).
+- Quinn Reynolds: quantifying environmental action in faith communities
+- Madelyn Zhang: acute lower respiratory infections associated with air pollution exposure in rural Bangladesh
+- Kensley Zhou: multi-frequency noise sources in the Permian Basin

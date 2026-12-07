@@ -1,0 +1,30 @@
+# The sidebar shown on every page: photo, address lines, page links and other links.
+
+photo: IMG_4450.jpg
+
+# The lines under your photo, in order.
+address:
+  - Professor
+  - University of Toronto
+  - Department of Statistical Sciences
+  - School of the Environment
+  - 700 University Ave
+  - Toronto, Ontario, Canada
+
+# Pages of this website. To add a page, create e.g. students.md and add it here.
+pages:
+  - name: Home
+    url: /
+  - name: Teaching
+    url: /teaching.html
+
+# Links to other websites, in order.
+links:
+  - name: UToronto Faculty Website
+    url: https://www.statistics.utoronto.ca/people/directories/all-faculty/meredith-franklin
+  - name: GitHub Profile
+    url: https://github.com/meredithfranklin
+  - name: Google Scholar
+    url: https://scholar.google.com/citations?user=kIHe4WAAAAAJ&hl=en
+  - name: LinkedIn
+    url: https://www.linkedin.com/in/meredithfranklin
