@@ -20,7 +20,7 @@ links:
     url: https://keck.usc.edu/faculty-search/meredith-franklin/
   - name: GitHub Profile
     url: https://github.com/meredithfranklin
-  - name: Research
+  - name: Google Scholar
     url: https://scholar.google.com/citations?user=kIHe4WAAAAAJ&hl=en
   - name: LinkedIn
     url: https://www.linkedin.com/in/meredithfranklin
@@ -42,6 +42,9 @@ My research focuses on the development of spatiotemporal methods in statistics a
 
   *Related work:* [Yin et al. 2020](https://doi.org/10.1021/acs.est.0c01987), [Fallah-Shorshani et al. 2022](https://doi.org/10.1016/j.envint.2022.107583) (modeling traffic noise); [Frelau et al. 2026](https://doi.org/10.3397/NC_2026_0156) (traffic noise by vehicle class in Toronto)
 
+- Funded by a [Data Sciences Institute Catalyst Grant](https://www.environment.utoronto.ca/news/data-sciences-institute-dsi%C2%A0catalyst-grant-recipients), we are working with Tanhum Yoreh (School of the Environment) and Vianey Leos Barajas (Statistical Sciences) to develop a data science framework for quantifying environmental action in faith communities.
+
+
 - Funded by the NIH, we are leveraging satellite data of wildfires and smoke to better understand exposures and their impacts on air quality and subsequently on age-related disease endpoints in the [California Teachers Study](https://www.calteachersstudy.org/).
 
   *Selected papers:* [Cauble et al. 2025](https://doi.org/10.1038/s41598-025-30900-x)
@@ -54,7 +57,7 @@ My research focuses on the development of spatiotemporal methods in statistics a
 
   *Selected papers:* [Franklin et al. 2026](https://doi.org/10.1021/acsestair.5c00429), [Caputi et al. 2026](https://doi.org/10.1525/elementa.2025.00128), [HEI Research Report 231](https://www.healtheffects.org/publication/assessing-source-contributions-air-quality-and-noise-unconventional-oil-shale-plays) (Permian Basin); [Franklin et al. 2019](https://doi.org/10.1021/acs.est.8b05355), [Johnston et al. 2020](https://doi.org/10.1021/acs.est.0c00410), [Cushing et al. 2020](https://doi.org/10.1289/EHP6394) (flaring)
 
-- In another [HEI-funded project](https://www.healtheffects.org/air-pollution/traffic-related-air-pollution) we are modeling exposures to non-tailpipe pollutants including particulate matter metals and noise to examine their role on children's health including [stress](https://jamanetwork.com/journals/jamanetworkopen/article-abstract/2771930), [sleep](https://journals.lww.com/environepidem/fulltext/2023/08000/Disparities_in_greenspace_associated_with_sleep.11.aspx), and [lung function](https://www.sciencedirect.com/science/article/pii/S001393511730172X). Through this work we have made methodological advancements, particularly in machine learning for exposure assessment and [uncertainty quantification](https://arxiv.org/abs/2304.11732).
+- In another [HEI-funded project](https://www.healtheffects.org/air-pollution/traffic-related-air-pollution) we are modeling exposures to non-tailpipe pollutants including particulate matter metals and noise to examine their role on children's health including [stress](https://jamanetwork.com/journals/jamanetworkopen/article-abstract/2771930), [sleep](https://journals.lww.com/environepidem/fulltext/2023/08000/Disparities_in_greenspace_associated_with_sleep.11.aspx), and [lung function](https://www.sciencedirect.com/science/article/pii/S001393511730172X).
 
   *Selected papers:* [HEI Research Report 241](https://www.healtheffects.org/publication/intersections-hot-spots-assessing-contribution-localized-nontailpipe-emissions-and-noise), [Yin et al. 2022](https://doi.org/10.1016/j.envint.2022.107247), [Fallah-Shorshani et al. 2024](https://doi.org/10.1016/j.scitotenv.2024.173900)
 
