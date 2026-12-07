@@ -17,6 +17,8 @@ pages:
     url: /
   - name: Teaching
     url: /teaching.html
+  - name: Students
+    url: /students.html
 
 # Links to other websites, in order.
 links:

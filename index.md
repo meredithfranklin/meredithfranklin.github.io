@@ -43,23 +43,3 @@ My research focuses on the development of spatiotemporal methods in statistics a
 - With a multi-institution team, we are modeling community exposures to [hydrogen sulfide](https://envhealthcenters.usc.edu/infographics/infographic-hydrogen-sulfide-and-health) during routine conditions and in the wake of an accidental release that caused concentrations to spike, and linking them to health outcomes in the community.
 
   *Selected papers:* [Franklin et al. 2026](https://doi.org/10.1016/j.envpol.2026.127916)
-
-### Current Students
-
-**PhD students**
-
-- Yovna Junglee (Statistical Sciences): space-time covariance models for spatially misaligned data
-- Mandy Yao (Statistical Sciences): convolutional smooth quantile machine learning and uncertainty quantification
-- Jerry Wu (Statistical Sciences): advances in non-negative matrix factorization
-- Fred Song (Statistical Sciences): adaptive experiments in high-dimensional settings
-- Bernard Miskic (Statistical Sciences): multipollutant models with extreme values
-- Timoteo Frelau (Civil & Mineral Engineering): noise in freight transportation
-- Joey Hotz (Statistical Sciences)
-- Vinky Zhang (Statistical Sciences)
-
-**Undergraduate student researchers**
-
-- Alice Lu: satellite model transferability
-- Quinn Reynolds: quantifying environmental action in faith communities
-- Madelyn Zhang: acute lower respiratory infections associated with air pollution exposure in rural Bangladesh
-- Kensley Zhou: multi-frequency noise sources in the Permian Basin
