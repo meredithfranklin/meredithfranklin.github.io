@@ -34,19 +34,33 @@ My research focuses on the development of spatiotemporal methods in statistics a
 
 ### Ongoing Projects
 
-- With a Catalyst Grant from the [Lawson Climate Institute](https://lci.utoronto.ca/lawson-climate-institute-announces-inaugural-catalyst-grant-recipients/), we are downscaling CMIP6 historical and future heat metrics. We are integrating these into [HealthyPlan.City](https://healthyplan.city/en) to better understand how Canadians are impacted by environmental exposures.
+- With a Catalyst Grant from the [Lawson Climate Institute](https://lci.utoronto.ca/lawson-climate-institute-announces-inaugural-catalyst-grant-recipients/), we are using diffusion models coupled with foundation models to downscale CMIP6 historical and future heat metrics. We are integrating these into [HealthyPlan.City](https://healthyplan.city/en) to better understand how Canadians are impacted by environmental exposures.
 
-- With Marianne Hatzopoulou (Civil & Mineral Engineering) and a [Joint Seed Grant](https://www.engineering.utoronto.ca/2026-2028-joint-seed-grant-recipients-announced/) from the Faculty of Applied Science & Engineering, we are targeting the noise burden in Toronto. Beginning in summer 2026, we are measuring indoor and outdoor noise in neighborhoods around the FIFA fan festival, the stadium, and Billy Bishop airport, and developing neighborhood-scale exposure models to understand how noise affects sleep and health.
+  *Related work:* [Xiang et al. 2025](https://doi.org/10.48550/arXiv.2512.05139) (generative downscaling of satellite images)
 
-- With a team from Texas A&M, UCLA, USC, BoulderAir, and funding from [HEI Energy](https://www.heienergy.org/research/air-quality-and-noise/franklin) we are conducting extensive monitoring of air pollutants, greenhouse gases, radioactivity and noise in two major unconventional oil shales in the US Southwest. We aim to better understand the community exposures in the region. See more and [real-time data](https://www.bouldair.com/loving.htm). This project follows [our research on flaring](https://envhealthcenters.usc.edu/flare) from oil and gas operations in the Eagle Ford, TX and its association with adverse health effects.
+- With Marianne Hatzopoulou (Civil & Mineral Engineering) and a [Joint Seed Grant](https://www.engineering.utoronto.ca/2026-2028-joint-seed-grant-recipients-announced/) from the Faculty of Applied Science & Engineering, we are targeting the noise burden in Toronto. Beginning in summer 2026, we are measuring indoor and outdoor noise in Toronto neighborhoods, and developing neighborhood-scale exposure models to understand how noise affects sleep and health.
 
-- With funding from NASA and a team from the VA and Harvard, we have been using satellite remote sensing to retrospectively track [Veterans' exposure to smoke, dust and air pollution](https://appliedsciences.nasa.gov/our-impact/story/nasa-data-tracks-veterans-exposure-smoke-and-air-pollution).
+  *Related work:* [Yin et al. 2020](https://doi.org/10.1021/acs.est.0c01987), [Fallah-Shorshani et al. 2022](https://doi.org/10.1016/j.envint.2022.107583) (modeling traffic noise); [Frelau et al. 2026](https://doi.org/10.3397/NC_2026_0156) (traffic noise by vehicle class in Toronto)
 
 - Funded by the NIH, we are leveraging satellite data of wildfires and smoke to better understand exposures and their impacts on air quality and subsequently on age-related disease endpoints in the [California Teachers Study](https://www.calteachersstudy.org/).
 
+  *Selected papers:* [Cauble et al. 2025](https://doi.org/10.1038/s41598-025-30900-x)
+
+- With funding from NASA and a team from the VA and Harvard, we have been using satellite remote sensing to retrospectively track [Veterans' exposure to smoke, dust and air pollution](https://appliedsciences.nasa.gov/our-impact/story/nasa-data-tracks-veterans-exposure-smoke-and-air-pollution).
+
+  *Selected papers:* [Franklin et al. 2025](https://doi.org/10.1038/s41370-025-00804-z); [National Academies report 2020](https://doi.org/10.17226/25837) (committee member)
+
+- With a team from Texas A&M, UCLA, USC, BoulderAir, and funding from [HEI Energy](https://www.heienergy.org/research/air-quality-and-noise/franklin) we are conducting extensive monitoring of air pollutants, greenhouse gases, radioactivity and noise in two major unconventional oil shales in the US Southwest. We aim to better understand the community exposures in the region. See more and [real-time data](https://www.bouldair.com/loving.htm). This project follows [our research on flaring](https://envhealthcenters.usc.edu/flare) from oil and gas operations in the Eagle Ford, TX and its association with adverse health effects.
+
+  *Selected papers:* [Franklin et al. 2026](https://doi.org/10.1021/acsestair.5c00429), [Caputi et al. 2026](https://doi.org/10.1525/elementa.2025.00128), [HEI Research Report 231](https://www.healtheffects.org/publication/assessing-source-contributions-air-quality-and-noise-unconventional-oil-shale-plays) (Permian Basin); [Franklin et al. 2019](https://doi.org/10.1021/acs.est.8b05355), [Johnston et al. 2020](https://doi.org/10.1021/acs.est.0c00410), [Cushing et al. 2020](https://doi.org/10.1289/EHP6394) (flaring)
+
 - In another [HEI-funded project](https://www.healtheffects.org/air-pollution/traffic-related-air-pollution) we are modeling exposures to non-tailpipe pollutants including particulate matter metals and noise to examine their role on children's health including [stress](https://jamanetwork.com/journals/jamanetworkopen/article-abstract/2771930), [sleep](https://journals.lww.com/environepidem/fulltext/2023/08000/Disparities_in_greenspace_associated_with_sleep.11.aspx), and [lung function](https://www.sciencedirect.com/science/article/pii/S001393511730172X). Through this work we have made methodological advancements, particularly in machine learning for exposure assessment and [uncertainty quantification](https://arxiv.org/abs/2304.11732).
 
+  *Selected papers:* [HEI Research Report 241](https://www.healtheffects.org/publication/intersections-hot-spots-assessing-contribution-localized-nontailpipe-emissions-and-noise), [Yin et al. 2022](https://doi.org/10.1016/j.envint.2022.107247), [Fallah-Shorshani et al. 2024](https://doi.org/10.1016/j.scitotenv.2024.173900)
+
 - With a team led by colleagues at USC we are modeling exposures to [Hydrogen Sulfide](https://envhealthcenters.usc.edu/infographics/infographic-hydrogen-sulfide-and-health) in the wake of an accidental release that caused concentrations to spike.
+
+  *Selected papers:* [Franklin et al. 2026](https://doi.org/10.1016/j.envpol.2026.127916)
 
 ### Teaching
 
