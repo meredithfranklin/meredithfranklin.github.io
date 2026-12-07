@@ -3,3 +3,11 @@
 .RData
 .Ruserdata
 .DS_Store
+
+# Python
+*.py
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
