@@ -16,8 +16,6 @@ address:
 links:
   - name: UToronto Faculty Website
     url: https://www.statistics.utoronto.ca/people/directories/all-faculty/meredith-franklin
-  - name: USC Faculty Website
-    url: https://keck.usc.edu/faculty-search/meredith-franklin/
   - name: GitHub Profile
     url: https://github.com/meredithfranklin
   - name: Google Scholar
@@ -54,7 +52,7 @@ My research focuses on the development of spatiotemporal methods in statistics a
 
   *Selected papers:* [Franklin et al. 2025](https://doi.org/10.1038/s41370-025-00804-z); [National Academies report 2020](https://doi.org/10.17226/25837) (committee member)
 
-- With a team from Texas A&M, UCLA, USC, BoulderAir, and funding from [HEI Energy](https://www.heienergy.org/research/air-quality-and-noise/franklin) we are conducting extensive monitoring of air pollutants, greenhouse gases, radioactivity and noise in two major unconventional oil shales in the US Southwest. We aim to better understand the community exposures in the region. See more and [real-time data](https://www.bouldair.com/loving.htm). This project follows [our research on flaring](https://envhealthcenters.usc.edu/flare) from oil and gas operations in the Eagle Ford, TX and its association with adverse health effects.
+- With a team from Texas A&M, UCLA, UCI, BoulderAir, and funding from [HEI Energy](https://www.heienergy.org/research/air-quality-and-noise/franklin) we are conducting extensive monitoring of air pollutants, greenhouse gases, radioactivity and noise in two major unconventional oil shales in the US Southwest. We aim to better understand the community exposures in the region. See more and [real-time data](https://www.bouldair.com/loving.htm). This project follows [our research on flaring](https://envhealthcenters.usc.edu/flare) from oil and gas operations in the Eagle Ford, TX and its association with adverse health effects.
 
   *Selected papers:* [Franklin et al. 2026](https://doi.org/10.1021/acsestair.5c00429), [Caputi et al. 2026](https://doi.org/10.1525/elementa.2025.00128), [HEI Research Report 231](https://www.healtheffects.org/publication/assessing-source-contributions-air-quality-and-noise-unconventional-oil-shale-plays) (Permian Basin); [Franklin et al. 2019](https://doi.org/10.1021/acs.est.8b05355), [Johnston et al. 2020](https://doi.org/10.1021/acs.est.0c00410), [Cushing et al. 2020](https://doi.org/10.1289/EHP6394) (flaring)
 
@@ -65,6 +63,25 @@ My research focuses on the development of spatiotemporal methods in statistics a
 - With a multi-institution team, we are modeling community exposures to [hydrogen sulfide](https://envhealthcenters.usc.edu/infographics/infographic-hydrogen-sulfide-and-health) during routine conditions and in the wake of an accidental release that caused concentrations to spike, and linking them to health outcomes in the community.
 
   *Selected papers:* [Franklin et al. 2026](https://doi.org/10.1016/j.envpol.2026.127916)
+
+### Students
+
+**PhD students**
+
+- Yovna Junglee (Statistical Sciences, co-supervised): space-time covariance models for spatially misaligned data
+- Mandy Yao (Statistical Sciences): environmental mixture modeling
+- Jerry Wu (Statistical Sciences): advances in non-negative matrix factorization
+- Fred Song (Statistical Sciences, co-supervised): adaptive experiments in high-dimensional settings
+- Bernard Miskic (Statistical Sciences, co-supervised)
+- Timoteo Frelau (Civil & Mineral Engineering, co-supervised): noise extremes in freight transportation
+- Joey Hotz (Statistical Sciences)
+- Vinky Zhang (Statistical Sciences, co-supervised)
+
+**Undergraduate researchers (summer 2026)**
+
+- Quinn Reynolds: quantifying environmental action in faith communities
+- Alice Lu: satellite model transferability
+- Kensley Zhou and Madelyn Zhang: assessing methane emissions from satellites
 
 ### Teaching
 
