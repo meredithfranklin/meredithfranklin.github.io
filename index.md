@@ -46,10 +46,9 @@ My research focuses on the development of spatiotemporal methods in statistics a
 
   *Selected papers:* [Reynolds et al. 2026](https://arxiv.org/abs/2609.16627)
 
-
 - Funded by the NIH, we are leveraging satellite data of wildfires and smoke to better understand exposures and their impacts on air quality and subsequently on age-related disease endpoints in the [California Teachers Study](https://www.calteachersstudy.org/).
 
-  *Selected papers:* [Cauble et al. 2025](https://doi.org/10.1038/s41598-025-30900-x)
+  *Selected papers:* [Wang et al. 2027](https://doi.org/10.1016/j.envres.2026.126221), [Cauble et al. 2025](https://doi.org/10.1038/s41598-025-30900-x)
 
 - With funding from NASA and a team from the VA and Harvard, we have been using satellite remote sensing to retrospectively track [Veterans' exposure to smoke, dust and air pollution](https://appliedsciences.nasa.gov/our-impact/story/nasa-data-tracks-veterans-exposure-smoke-and-air-pollution).
 
