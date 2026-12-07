@@ -58,7 +58,7 @@ My research focuses on the development of spatiotemporal methods in statistics a
 
   *Selected papers:* [HEI Research Report 241](https://www.healtheffects.org/publication/intersections-hot-spots-assessing-contribution-localized-nontailpipe-emissions-and-noise), [Yin et al. 2022](https://doi.org/10.1016/j.envint.2022.107247), [Fallah-Shorshani et al. 2024](https://doi.org/10.1016/j.scitotenv.2024.173900)
 
-- With a team led by colleagues at USC we are modeling exposures to [Hydrogen Sulfide](https://envhealthcenters.usc.edu/infographics/infographic-hydrogen-sulfide-and-health) in the wake of an accidental release that caused concentrations to spike.
+- With a multi-institution team, we are modeling community exposures to [hydrogen sulfide](https://envhealthcenters.usc.edu/infographics/infographic-hydrogen-sulfide-and-health) during routine conditions and in the wake of an accidental release that caused concentrations to spike, and linking them to health outcomes in the community.
 
   *Selected papers:* [Franklin et al. 2026](https://doi.org/10.1016/j.envpol.2026.127916)
 
