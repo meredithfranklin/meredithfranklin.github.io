@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ page.title | default: site.title }}</title>
+    <link rel="stylesheet" href="{{ '/stylesheets/styles2.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/stylesheets/pygment_trac.css' | relative_url }}">
+  </head>
+  <body>
+    <div class="wrapper">
+      <header>
+        <a href="{{ '/' | relative_url }}"><h1>{{ page.title | default: site.title }}</h1></a>
+        {% if page.photo %}<img src="{{ page.photo | relative_url }}" alt="{{ page.title }}">{% endif %}
+
+        <p>
+          {%- for line in page.address %}
+          {{ line }}{% unless forloop.last %}<br>{% endunless %}
+          {%- endfor %}
+        </p>
+
+        <p>
+          {%- for link in page.links %}
+          <a href="{{ link.url }}">{{ link.name }}</a>{% unless forloop.last %}<br>{% endunless %}
+          {%- endfor %}
+        </p>
+      </header>
+      <section>
+{{ content }}
+      </section>
+    </div>
+    <script>
+      // Open links to other websites in a new tab.
+      document.querySelectorAll('a[href^="http"]').forEach(function (a) {
+        if (a.hostname !== location.hostname) {
+          a.target = '_blank';
+          a.rel = 'noopener';
+        }
+      });
+    </script>
+  </body>
+</html>

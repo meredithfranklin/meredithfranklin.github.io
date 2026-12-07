@@ -1,0 +1,12 @@
+# Site settings for GitHub Pages (Jekyll).
+# You normally don't need to edit this file: page content lives in index.md.
+title: Meredith Franklin
+url: https://meredithfranklin.github.io
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+exclude:
+  - README.md
