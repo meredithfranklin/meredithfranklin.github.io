@@ -15,6 +15,7 @@ title: Students
 - Timoteo Frelau (Civil & Mineral Engineering): noise in freight transportation
 - Joey Hotz (Statistical Sciences)
 - Vinky Zhang (Statistical Sciences)
+- Yang Xiang (Statistical Sciences)
 
 **Undergraduate student researchers**
 
