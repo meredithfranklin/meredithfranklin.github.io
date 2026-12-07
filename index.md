@@ -42,7 +42,9 @@ My research focuses on the development of spatiotemporal methods in statistics a
 
   *Related work:* [Yin et al. 2020](https://doi.org/10.1021/acs.est.0c01987), [Fallah-Shorshani et al. 2022](https://doi.org/10.1016/j.envint.2022.107583) (modeling traffic noise); [Frelau et al. 2026](https://doi.org/10.3397/NC_2026_0156) (traffic noise by vehicle class in Toronto)
 
-- Funded by a [Data Sciences Institute Catalyst Grant](https://www.environment.utoronto.ca/news/data-sciences-institute-dsi%C2%A0catalyst-grant-recipients), we are working with Tanhum Yoreh (School of the Environment) and Vianey Leos Barajas (Statistical Sciences) to develop a data science framework for quantifying environmental action in faith communities.
+- Funded by a [Data Sciences Institute Catalyst Grant](https://www.environment.utoronto.ca/news/data-sciences-institute-dsi%C2%A0catalyst-grant-recipients), we are working with Tanhum Yoreh (School of the Environment) and Vianey Leos Barajas (Statistical Sciences) to develop a data science framework for quantifying environmental action in faith communities, using web data and large language models.
+
+  *Selected papers:* [Reynolds et al. 2026](https://arxiv.org/abs/2609.16627)
 
 
 - Funded by the NIH, we are leveraging satellite data of wildfires and smoke to better understand exposures and their impacts on air quality and subsequently on age-related disease endpoints in the [California Teachers Study](https://www.calteachersstudy.org/).
