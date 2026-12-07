@@ -39,7 +39,7 @@ title: Students
 
 ### Former Postdoctoral Fellows
 
-- Xiaozhe Yin (2023–2025)
-- Charlie Zhong (2020–2023)
-- Masoud Fallah-Shorshani (2019–2023)
-- Catherine Tuglus (2011–2012)
+- Xiaozhe Yin (2023-2025)
+- Charlie Zhong (2020-2023)
+- Masoud Fallah Shorshani (2019-2023)
+- Catherine Tuglus (2011-2012)

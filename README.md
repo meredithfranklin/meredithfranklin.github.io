@@ -1,3 +1,3 @@
-# meredithfranklin.github.io
+# Personal website
 
-Personal website, published at <https://meredithfranklin.github.io> by GitHub Pages.
+Published at <https://meredithfranklin.github.io> using GitHub Pages.
