@@ -1,10 +1,9 @@
 ---
 layout: default
 title: Meredith Franklin
-# The photo, address and links on the left are in _data/sidebar.yml.
 ---
 
-I am a Professor in the Department of Statistical Sciences and the School of the Environment at the University of Toronto. Previously I was a faculty member in the Biostatistics Division at the University of Southern California in Los Angeles (2010-2021).
+I am a Professor in the Department of Statistical Sciences and the School of the Environment at the University of Toronto. Previously I was a faculty member in the Biostatistics Division at the University of Southern California (2010-2021).
 
 ### Research
 

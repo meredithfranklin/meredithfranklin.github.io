@@ -1,8 +1,5 @@
-# The sidebar shown on every page: photo, address lines, page links and other links.
+photo: profile2.jpg
 
-photo: IMG_4450.jpg
-
-# The lines under your photo, in order.
 address:
   - Professor
   - University of Toronto
@@ -11,7 +8,6 @@ address:
   - 700 University Ave
   - Toronto, Ontario, Canada
 
-# Pages of this website. To add a page, create e.g. students.md and add it here.
 pages:
   - name: Home
     url: /
@@ -20,7 +16,6 @@ pages:
   - name: Students
     url: /students.html
 
-# Links to other websites, in order.
 links:
   - name: UToronto Faculty Website
     url: https://www.statistics.utoronto.ca/people/directories/all-faculty/meredith-franklin
