@@ -17,14 +17,8 @@ title: Students
 - Vinky Zhang (Statistical Sciences)
 - Yang Xiang (Statistical Sciences)
 
-**Undergraduate student researchers**
 
-- Alice Lu: satellite model transferability
-- Quinn Reynolds: quantifying environmental action in faith communities
-- Madelyn Zhang: acute lower respiratory infections associated with air pollution exposure in rural Bangladesh
-- Kensley Zhou: multi-frequency noise sources in the Permian Basin
-
-### Former PhD Students
+### Graduated PhD Students
 
 - Lei Sun (PhD Statistical Sciences, 2024)
 - Xiaozhe Yin (PhD Biostatistics, USC, 2023)
